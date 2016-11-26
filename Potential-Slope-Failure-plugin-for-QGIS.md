@@ -9,8 +9,8 @@ Two sets of input data are required:
 1. A Digital Elevation model (raster)
 2. A Boolean raster where 0 = no cohesive soils and 1 = cohesive soils.
 
-_Both raster datasets must be of same size and extent._
+> _Both raster datasets must be of same size and extent._
 
-Two additional setting can be made:
-1. Number of search directions.
-2. Slope failure angle.
+Two additional settings can be made:
+* Number of search directions. 
+* Slope failure angle.
